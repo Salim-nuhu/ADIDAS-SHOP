@@ -1,0 +1,169 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Arial', sans-serif; background: #fff; color: #000; }
+header {
+    background-color: #000;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+h1{
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+.logo img { height: 50px; }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
+nav a:hover { text-decoration: underline; }
+.container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+.announcement {
+    text-align: center;
+    background: #000;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+.item-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+.item {
+    border: 1px solid #eee;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+.item:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.item img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s;
+}
+.item h3 { margin: 15px 0 10px; font-size: 20px; }
+.item p { font-weight: bold; margin-bottom: 15px; flex-grow: 1; }
+.buy-button {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+
+.hero {
+            width: 100%;
+            height: 500px;
+            background-image: url('https://i.pinimg.com/1200x/90/c1/c4/90c1c4eaf852b62b2c75b1697e1ca01b.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            margin-bottom: 40px;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+        }
+        
+        .hero-content {
+            position: relative;
+            text-align: center;
+            color: white;
+            z-index: 1;
+            max-width: 800px;
+            padding: 20px;
+        }
+        
+        .hero h1 {
+            font-size: 56px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+        
+        .hero-button {
+            background: white;
+            color: black;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+        
+        .hero-button:hover {
+            background: #000;
+            color: white;
+            transform: scale(1.05);
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                height: 400px;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+        }
+
+
+
+
+.buy-button:hover { background: #333; }
+footer {
+    background: #000;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+.footer-container { display: flex; flex-wrap: wrap; justify-content: space-around; max-width: 1200px; margin: 0 auto 20px; }
+.footer-section { min-width: 200px; margin: 20px; }
+.footer-section h4 { border-bottom: 2px solid #555; padding-bottom: 10px; }
+.footer-section ul { list-style: none; }
+.footer-section a { color: white; text-decoration: none; }
+.footer-section a:hover { text-decoration: underline; }
+
+/* About/Contact specific */
+.about-image { max-width: 80%; display: block; margin: 30px auto; }
+form { max-width: 600px; margin: 0 auto; background: #f9f9f9; padding: 30px; border-radius: 8px; }
+form label { display: block; margin: 10px 0 5px; font-weight: bold; }
+form input, form textarea { width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px; }
+form button { background: #000; color: white; padding: 15px; border: none; cursor: pointer; }
+form button:hover { background: #333; }
